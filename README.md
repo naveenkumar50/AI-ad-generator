@@ -120,7 +120,7 @@ AI-ad-generator/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-ad-generator.git
+git clone https://github.com/YOUR_USERNAME/AI-ad-generator.git](https://github.com/naveenkumar50/AI-ad-generator
 ```
 
 Navigate to the project:
